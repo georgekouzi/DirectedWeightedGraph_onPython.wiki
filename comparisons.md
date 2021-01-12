@@ -3,8 +3,16 @@ This project is done to compare the run times of a directed weighted graph in ja
 
 
 --------------------------------------------
-### The winner it is the networkx library and in second place it the code that written in java and in last place the code that written in Peyton:
+### It can be seen that in most scenarios java is faster - (each function was tested 100 times in each graph)
+
+
+![](https://github.com/georgekouzi/DirectedWeightedGraph_onPython/blob/main/image/12.PNG?raw=true)
+
+## so our winner is java!!!:
+
 -------------------------------------
+
+
 # Networks Results:
 
 ![](https://github.com/georgekouzi/DirectedWeightedGraph_onPython/blob/main/image/networkx.PNG?raw=true)
